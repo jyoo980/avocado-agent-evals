@@ -1,0 +1,3 @@
+[submodule "avocado-agent"]
+	path = avocado-agent
+	url = git@github.com:jyoo980/avocado-agent.git
